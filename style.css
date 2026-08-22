@@ -156,9 +156,7 @@ nav,
 .dark-theme section {
   background-color: #242424;
 }
-.dark-theme #personal-logo {
-  filter: none;
-}
+
 .dark-theme .scroll__icon {
   border-color: white;
 }
@@ -285,7 +283,6 @@ nav {
 #personal-logo {
   width: 50px;
   height: 50px;
-  filter: invert(1);
 }
 
 .nav__link--list {
