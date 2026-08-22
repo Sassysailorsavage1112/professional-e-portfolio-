@@ -685,6 +685,9 @@ footer {
   opacity: 1;
 }
 
+.footer__social--link {
+margin: 8px 12px;
+}
 /* Small phones, tablets, large smart phones */
 @media (max-width: 768px) {
   .title {
